@@ -3,10 +3,11 @@
 
 > Media pembelajaran interaktif berbasis web untuk membantu peserta didik Kelas IV Sekolah Dasar memahami konsep wujud zat dan perubahannya melalui simulasi virtual.
 
-![Status](https://img.shields.io/badge/Status-Development-blue)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+![Project](https://img.shields.io/badge/Project-Skripsi-blueviolet)
 ![Platform](https://img.shields.io/badge/Platform-Web-success)
-![Education](https://img.shields.io/badge/Level-Kelas%20IV%20SD-orange)
-![License](https://img.shields.io/badge/License-Educational-lightgrey)
+![Education](https://img.shields.io/badge/Target-Kelas%20IV%20SD-orange)
+![Language](https://img.shields.io/badge/Language-Indonesia-red)
 
 ---
 
@@ -24,23 +25,36 @@ Proyek ini dikembangkan sebagai bagian dari penelitian pengembangan media pembel
 
 Media ini dikembangkan untuk:
 
-- Membantu peserta didik memahami konsep wujud zat.
+- Membantu peserta didik memahami konsep wujud zat dan perubahannya.
 - Memvisualisasikan proses perubahan wujud zat melalui simulasi virtual.
-- Meningkatkan motivasi belajar peserta didik.
+- Meningkatkan motivasi belajar peserta didik dalam pembelajaran.
 - Menyediakan media pembelajaran yang menarik, interaktif, dan mudah digunakan.
 - Mendukung proses pembelajaran di sekolah maupun belajar mandiri.
 
 ---
 
+## ✨ Fitur
+
+Media ini memiliki beberapa fitur utama, yaitu:
+- 🏠 Halaman Beranda
+- 📚 Materi Wujud Zat dan Perubahannya
+- 🎥 Video Pembelajaran
+- 🧪 Virtual Laboratory
+- 🎮 Game Edukatif
+- 📝 Evaluasi pembelajaran
+- 👩‍💻 Profil Pengembang
+- 💻 Dapat diakses melalui browser
+
+---
+
 ## 📚 Materi Pembelajaran
 
-Materi yang tersedia meliputi:
+Materi yang disajikan meliputi:
 
-- Jenis-jenis wujud zat
-  - Padat
-  - Cair
-  - Gas
-- Sifat-sifat setiap wujud zat
+- Pengertian wujud zat
+- Wujud zat padat
+- Wujud zat cair
+- Wujud zat gas
 - Perubahan wujud zat
   - Mencair
   - Membeku
@@ -52,15 +66,11 @@ Materi yang tersedia meliputi:
 
 ---
 
-## ✨ Fitur
+## 🖥️ Demo Media
 
-- 📖 Materi pembelajaran interaktif
-- 🧪 Simulasi Virtual Laboratory
-- 🎨 Ilustrasi dan animasi menarik
-- 🎮 Game edukatif untuk memperkuat pemahaman konsep
-- ✅ Evaluasi pembelajaran
-- 📱 Responsive Design
-- 💻 Dapat diakses melalui browser
+Media dapat diakses melalui GitHub Pages:
+
+ **https://fauziah04nianingsih-arch.github.io/VLab-Wujud-Zat-dan-Perubahannya-untuk-Kelas-4-SD-MI/**
 
 ---
 
@@ -77,27 +87,14 @@ Materi yang tersedia meliputi:
 
 ## 🚀 Cara Menjalankan
 
-### Menjalankan Secara Lokal
+### Secara Online
 
-1. Clone repository
+Buka media melalui GitHub Pages menggunakan tautan pada bagian **Demo Media**.
 
-```bash
-git clone https://github.com/username/nama-repository.git
-```
-
-2. Masuk ke folder project
-
-```bash
-cd nama-repository
-```
-
-3. Buka file
-
-```
-index.html
-```
-
-menggunakan browser.
+### Secara Lokal
+1. Clone repository.
+2. Buka folder proyek.
+3. Jalankan file `index.html` menggunakan browser.
 
 ---
 
@@ -105,8 +102,8 @@ menggunakan browser.
 
 Media ini ditujukan untuk:
 
-* Peserta Didik Kelas IV SD
-* Guru Sekolah Dasar
+* Peserta Didik Kelas IV SD/MI
+* Guru SD/MI
 * Mahasiswa PGSD atau PGMI
 * Peneliti bidang media pembelajaran
 
@@ -115,28 +112,6 @@ Media ini ditujukan untuk:
 ## 📖 Metode Pengembangan
 
 Media ini dikembangkan menggunakan model penelitian dan pengembangan (Research and Development/R&D) dengan mengadaptasi model pengembangan 4D Thiagarajan.
-
----
-
-## 🤝 Kontribusi
-
-Kontribusi sangat terbuka.
-
-Apabila ingin memberikan saran maupun perbaikan silakan:
-
-1. Fork repository
-2. Buat branch baru
-3. Commit perubahan
-4. Push ke GitHub
-5. Buat Pull Request
-
----
-
-## 📜 Lisensi
-
-Repository ini dibuat untuk kepentingan pendidikan dan penelitian.
-
-Silakan digunakan sebagai referensi dengan tetap mencantumkan sumber apabila digunakan dalam penelitian maupun pengembangan lebih lanjut.
 
 ---
 
@@ -165,7 +140,28 @@ yang telah mendukung proses pengembangan media pembelajaran ini.
 
 ---
 
+## 🤝 Kontribusi
+
+Kontribusi sangat terbuka.
+
+Apabila ingin memberikan saran maupun perbaikan silakan:
+
+1. Fork repository
+2. Buat branch baru
+3. Commit perubahan
+4. Push ke GitHub
+5. Buat Pull Request
+
+---
+
+## 📜 Lisensi
+
+Repository ini dibuat untuk kepentingan pendidikan dan penelitian.
+
+Silakan digunakan sebagai referensi dengan tetap mencantumkan sumber apabila digunakan dalam penelitian maupun pengembangan lebih lanjut.
+
+---
+
 ⭐ Apabila repository ini bermanfaat, jangan lupa memberikan **Star** pada repository ini.
 
-```
 ```
