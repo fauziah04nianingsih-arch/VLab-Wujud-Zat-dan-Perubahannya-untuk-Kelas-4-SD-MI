@@ -182,7 +182,7 @@
         .menu-toggle-btn { background: none; border: none; font-size: 1.4rem; color: var(--primary); cursor: pointer; padding: 5px; }
 
         .sidebar {
-            width: 280px;
+            width: 320px; /* Diperlebar agar semua menu terlihat jelas */
             background-color: var(--white);
             border-right: 1px solid #e3e6f0;
             display: flex;
@@ -197,27 +197,64 @@
 
         .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 1.5rem; }
         .brand-icon { background: linear-gradient(135deg, var(--primary), #224abe); color: white; width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; animation: pulse-glow 3s infinite; }
-        .brand-info h4 { font-size: 1rem; color: #3a3b45; }
-        .brand-info span { font-size: 0.75rem; color: var(--text-muted); }
+        .brand-info h4 { font-size: 1.1rem; color: #3a3b45; font-weight: 700;}
+        .brand-info span { font-size: 0.75rem; color: var(--text-muted); font-weight: 500;}
 
-        .user-profile { background-color: #f0f2f9; padding: 0.8rem 1rem; border-radius: 10px; display: flex; align-items: center; gap: 12px; margin-bottom: 1.5rem; border: 1px solid rgba(78, 115, 223, 0.1); }
+        .user-profile { background-color: #f0f2f9; padding: 0.8rem 1rem; border-radius: 12px; display: flex; align-items: center; gap: 12px; margin-bottom: 1.5rem; border: 1px solid rgba(78, 115, 223, 0.1); }
         .avatar { width: 45px; height: 45px; border-radius: 50%; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 1.2rem; flex-shrink: 0; overflow: hidden; border: 2px solid white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
         .avatar img { width: 100%; height: 100%; object-fit: cover; display: none; }
         .user-info { overflow: hidden; }
         .user-info h5 { font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
         .user-info p { font-size: 0.75rem; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-        .badge { display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 0.65rem; font-weight: bold; background: var(--success); color: white; margin-top: 3px; }
+        .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 0.65rem; font-weight: bold; background: var(--success); color: white; margin-top: 3px; }
         .teacher-badge { background-color: #f6c23e !important; color: #333 !important; }
 
-        .nav-menu { list-style: none; display: flex; flex-direction: column; gap: 6px; }
-        .nav-item { display: flex; align-items: center; gap: 12px; padding: 0.7rem 1rem; color: var(--text-muted); text-decoration: none; border-radius: 10px; cursor: pointer; font-weight: 500; font-size: 0.9rem; transition: all 0.2s; }
-        .nav-item i { transition: transform 0.3s; }
+        /* MODIFIKASI: Visualisasi Menu Lebih Menarik */
+        .nav-menu { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+        .nav-item { 
+            display: flex; 
+            align-items: center; 
+            gap: 12px; 
+            padding: 0.8rem 1.2rem; 
+            color: var(--text-muted); 
+            text-decoration: none; 
+            border-radius: 50px; /* Pill shape */
+            cursor: pointer; 
+            font-weight: 500; 
+            font-size: 0.9rem; 
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1); 
+            background: transparent;
+        }
+        .nav-item i { transition: transform 0.3s; font-size: 1.1rem; width: 20px; text-align: center; }
+        .nav-item:hover { 
+            background-color: var(--primary-light); 
+            color: var(--primary); 
+            transform: translateX(5px);
+        }
         .nav-item:hover i { transform: scale(1.2) rotate(5deg); }
-        .nav-item:hover, .nav-item.active { background-color: var(--primary); color: var(--white); box-shadow: 0 4px 10px rgba(78, 115, 223, 0.25); }
-        .logout-btn { margin-top: auto; color: #e74a3b; }
-        .logout-btn:hover { background-color: #fff1f0; color: #e74a3b !important; }
+        .nav-item.active { 
+            background: linear-gradient(135deg, var(--primary), #224abe); 
+            color: var(--white); 
+            box-shadow: 0 4px 15px rgba(78, 115, 223, 0.4); 
+            transform: translateX(5px);
+            font-weight: 600;
+        }
+        .logout-btn { margin-top: auto; color: #e74a3b; border: 1px solid transparent; }
+        .logout-btn:hover { background-color: #fff1f0; color: #e74a3b !important; border: 1px solid #ffccc7; }
 
-        .welcome-banner { background: linear-gradient(to right, #ffffff, #f0f4ff); padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow); margin-bottom: 2rem; line-height: 1.6; text-align: justify; border-left: 6px solid var(--primary); position: relative; overflow: hidden; }
+        /* MODIFIKASI: Welcome Banner Lebih Indah */
+        .welcome-banner { 
+            background: linear-gradient(120deg, #ffffff 0%, #f0f4ff 100%); 
+            padding: 2rem; 
+            border-radius: 16px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+            margin-bottom: 2rem; 
+            line-height: 1.6; 
+            text-align: justify; 
+            border-left: 6px solid var(--primary); 
+            position: relative; 
+            overflow: hidden; 
+        }
         
         .science-illustration-box { display: flex; background: white; border-radius: var(--border-radius); padding: 1.5rem; margin-bottom: 2rem; box-shadow: var(--shadow); gap: 1.5rem; align-items: center; border-top: 4px solid var(--info); flex-wrap: wrap; }
         .matter-graphic { flex: 1; min-width: 150px; background: #f8f9fc; border-radius: 8px; padding: 1rem; text-align: center; border: 1px dashed #d1d3e2; }
@@ -232,29 +269,57 @@
 
         .dashboard-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; }
         .section-title { font-size: 1.2rem; font-weight: 600; margin-bottom: 1.2rem; grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; }
+        
+        /* MODIFIKASI: Kartu Fitur (Feature Card) Lebih Hidup */
         .features-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
-        .feature-card { background: var(--white); padding: 1.5rem; border-radius: var(--border-radius); box-shadow: var(--shadow); cursor: pointer; transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1); display: flex; flex-direction: column; gap: 10px; border-bottom: 3px solid transparent; }
-        .feature-card:hover { transform: translateY(-5px); box-shadow: 0 1rem 2rem rgba(0,0,0,0.12); border-bottom-color: var(--primary); }
-        .feature-icon { width: 45px; height: 45px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; margin-bottom: 0.5rem; transition: transform 0.3s; }
-        .feature-card:hover .feature-icon { transform: scale(1.1) rotate(-5deg); }
-        .feature-card h4 { font-size: 1rem; color: var(--text-color); }
-        .feature-card p { font-size: 0.8rem; color: var(--text-muted); line-height: 1.4; }
+        .feature-card { 
+            background: var(--white); 
+            padding: 1.5rem; 
+            border-radius: 16px; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+            cursor: pointer; 
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1); 
+            display: flex; 
+            flex-direction: column; 
+            gap: 10px; 
+            border: 1px solid #edf2f9;
+            border-bottom: 4px solid #e3e6f0; 
+        }
+        .feature-card:hover { 
+            transform: translateY(-8px); 
+            box-shadow: 0 1.5rem 2.5rem rgba(0,0,0,0.1); 
+            border-bottom-color: var(--primary); 
+        }
+        .feature-icon { 
+            width: 50px; 
+            height: 50px; 
+            border-radius: 12px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            font-size: 1.4rem; 
+            margin-bottom: 0.5rem; 
+            transition: transform 0.3s; 
+        }
+        .feature-card:hover .feature-icon { transform: scale(1.15) rotate(-5deg); }
+        .feature-card h4 { font-size: 1.05rem; color: var(--text-color); font-weight: 700; }
+        .feature-card p { font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; }
 
-        .progress-sidebar { background: var(--white); padding: 1.5rem; border-radius: var(--border-radius); box-shadow: var(--shadow); align-self: start; border-top: 4px solid var(--primary); }
+        .progress-sidebar { background: var(--white); padding: 1.5rem; border-radius: 16px; box-shadow: var(--shadow); align-self: start; border-top: 4px solid var(--primary); }
         .progress-sidebar h3 { font-size: 1.1rem; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 8px;}
         .progress-item { margin-bottom: 1.2rem; }
-        .progress-info { display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 5px; font-weight: 500; }
-        .progress-bar-bg { background-color: var(--primary-light); height: 8px; border-radius: 10px; overflow: hidden; }
-        .progress-bar-fill { background-color: var(--primary); height: 100%; width: 0%; transition: width 0.5s ease; }
+        .progress-info { display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 5px; font-weight: 600; color: #5a5c69;}
+        .progress-bar-bg { background-color: var(--primary-light); height: 10px; border-radius: 10px; overflow: hidden; }
+        .progress-bar-fill { background-color: var(--primary); height: 100%; width: 0%; transition: width 0.8s cubic-bezier(0.25, 0.8, 0.25, 1); }
 
         .page-view { display: none; animation: fadeIn 0.4s ease forwards; }
         .page-view.active { display: block; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
 
-        .sub-section-card { background: var(--white); padding: 1.5rem; border-radius: var(--border-radius); box-shadow: var(--shadow); margin-bottom: 1.5rem; position: relative; }
-        .sub-section-card h3 { border-bottom: 2px solid var(--primary-light); padding-bottom: 0.5rem; margin-bottom: 1rem; color: var(--primary); display: flex; align-items: center; gap: 10px; }
+        .sub-section-card { background: var(--white); padding: 1.5rem; border-radius: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); margin-bottom: 1.5rem; position: relative; border: 1px solid #edf2f9;}
+        .sub-section-card h3 { border-bottom: 2px solid var(--primary-light); padding-bottom: 0.8rem; margin-bottom: 1.2rem; color: var(--primary); display: flex; align-items: center; gap: 10px; }
 
-        .triangle-container-box { background: #ffffff; border: 1px solid #e3e6f0; border-radius: 8px; padding: 2.5rem 1rem; margin: 1.5rem auto; max-width: 650px; position: relative; box-shadow: inset 0 0 10px rgba(0,0,0,0.02); }
+        .triangle-container-box { background: #ffffff; border: 1px solid #e3e6f0; border-radius: 12px; padding: 2.5rem 1rem; margin: 1.5rem auto; max-width: 650px; position: relative; box-shadow: inset 0 0 10px rgba(0,0,0,0.02); }
         .triangle-wrapper { position: relative; width: 100%; height: 380px; margin: 0 auto; }
         .beaker-node { position: absolute; width: 110px; text-align: center; z-index: 10; background: #ffffff; padding: 8px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border: 2px solid #e3e6f0; transition: transform 0.3s; }
         .beaker-node:hover { transform: scale(1.08); }
@@ -289,23 +354,22 @@
             .arrow-gas-cair { top: 48%; right: 4%; width: 40%; }
         }
 
-        .grid-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-top: 1rem; }
-        .link-item-box { background: #fdfdfd; border: 1px solid #e3e6f0; padding: 1rem; border-radius: 8px; display: flex; align-items: center; justify-content: space-between; gap: 10px; transition: all 0.2s; }
-        .link-item-box:hover { border-color: var(--primary); background: #fbfbfe; transform: translateX(3px); }
-        .link-info { display: flex; align-items: center; gap: 10px; }
-        .link-info label { font-size: 0.9rem; font-weight: 500; cursor: pointer; transition: color 0.3s; }
+        .grid-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.2rem; margin-top: 1rem; }
+        .link-item-box { background: #fdfdfd; border: 1px solid #e3e6f0; padding: 1.2rem; border-radius: 12px; display: flex; align-items: center; justify-content: space-between; gap: 10px; transition: all 0.3s ease; box-shadow: 0 2px 5px rgba(0,0,0,0.02); }
+        .link-item-box:hover { border-color: var(--primary); background: #f8faff; transform: translateY(-3px); box-shadow: 0 5px 15px rgba(78,115,223,0.1); }
+        .link-info { display: flex; align-items: center; gap: 12px; }
+        .link-info label { font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: color 0.3s; color: #4a4b55; }
         
-        .btn-open { padding: 0.4rem 0.8rem; background-color: var(--primary); color: white; border: none; border-radius: 6px; font-size: 0.8rem; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; transition: background 0.2s; }
-        .btn-open:hover { background-color: #2e59d9; }
+        .btn-open { padding: 0.5rem 1rem; background-color: var(--primary); color: white; border: none; border-radius: 8px; font-size: 0.85rem; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; transition: all 0.3s; }
+        .btn-open:hover { background-color: #2e59d9; transform: scale(1.05); }
 
-        /* MODIFIKASI WARNA CEKLIST KOTAK DAN TANDA */
         .chk-progress {
             appearance: none;
             -webkit-appearance: none;
-            width: 22px;
-            height: 22px;
+            width: 24px;
+            height: 24px;
             border: 2px solid #cbd5e1;
-            border-radius: 5px;
+            border-radius: 6px;
             background-color: white;
             display: inline-flex;
             align-items: center;
@@ -318,6 +382,7 @@
         .chk-progress:checked {
             background-color: #eafff5;
             border-color: var(--success);
+            box-shadow: 0 0 10px rgba(28, 200, 138, 0.2);
         }
         .chk-progress:checked::after {
             content: '\2714';
@@ -343,12 +408,14 @@
         .filter-container { display: flex; gap: 10px; margin-bottom: 1.5rem; align-items: center; background: #f8f9fc; padding: 1rem; border-radius: 8px; border: 1px solid #e3e6f0; flex-wrap: wrap; }
         .filter-container select { padding: 0.5rem 1rem; border-radius: 6px; border: 1px solid #d1d3e2; outline: none; }
 
-        .iframe-viewer { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 10000; padding: 2rem; flex-direction: column; }
+        .iframe-viewer { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 10000; padding: 2rem; flex-direction: column; backdrop-filter: blur(5px); }
         .iframe-header { display: flex; justify-content: space-between; align-items: center; color: white; margin-bottom: 1rem; gap: 10px; }
         .iframe-header-buttons { display: flex; gap: 10px; }
-        .iframe-close { background: #e74a3b; color: white; border: none; padding: 0.5rem 1rem; border-radius: 5px; cursor: pointer; font-weight: bold; }
-        .iframe-fullscreen { background: var(--success); color: white; border: none; padding: 0.5rem 1rem; border-radius: 5px; cursor: pointer; font-weight: bold; }
-        .iframe-container { flex-grow: 1; background: white; border-radius: 8px; overflow: hidden; -webkit-overflow-scrolling: touch; }
+        .iframe-close { background: #e74a3b; color: white; border: none; padding: 0.6rem 1.2rem; border-radius: 8px; cursor: pointer; font-weight: bold; transition: background 0.2s;}
+        .iframe-close:hover { background: #c0392b; }
+        .iframe-fullscreen { background: var(--success); color: white; border: none; padding: 0.6rem 1.2rem; border-radius: 8px; cursor: pointer; font-weight: bold; transition: background 0.2s;}
+        .iframe-fullscreen:hover { background: #138d62; }
+        .iframe-container { flex-grow: 1; background: white; border-radius: 12px; overflow: hidden; -webkit-overflow-scrolling: touch; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
         .iframe-container iframe { width: 100%; height: 100%; border: none; background: white; }
 
         .developer-profile-wrapper { display: flex; flex-direction: column; gap: 1.5rem; align-items: flex-start; }
@@ -494,7 +561,7 @@
 
                 <div class="dashboard-grid">
                     <div>
-                        <h3 class="section-title"><i class="fas fa-microscope"></i> Fitur Pembelajaran</h3>
+                        <h3 class="section-title"><i class="fas fa-microscope" style="color: var(--primary);"></i> Fitur Pembelajaran</h3>
                         <div class="features-grid">
                             <div class="feature-card" onclick="triggerNavIndex(1)">
                                 <div class="feature-icon" style="background:#e8f0fe; color:#1a73e8;"><i class="fas fa-info-circle"></i></div>
@@ -530,7 +597,7 @@
                     </div>
 
                     <div class="progress-sidebar">
-                        <h3><i class="fas fa-chart-pie"></i> Progres Belajar Anda</h3>
+                        <h3><i class="fas fa-chart-pie" style="color: var(--primary);"></i> Progres Belajar Anda</h3>
                         <div class="progress-item">
                             <div class="progress-info"><span>Materi Pembelajaran</span><span id="txt-p-ebook">0%</span></div>
                             <div class="progress-bar-bg"><div id="bar-p-ebook" class="progress-bar-fill" style="background:#1cc88a;"></div></div>
@@ -548,18 +615,18 @@
                             <div class="progress-bar-bg"><div id="bar-p-kuis" class="progress-bar-fill" style="background:#f6c23e;"></div></div>
                         </div>
                         
-                        <div class="progress-item" style="margin-top: 1.5rem; padding-top: 1rem; border-top: 1px dashed #e3e6f0;">
-                            <div class="progress-info" style="margin-bottom: 12px;">
-                                <span style="font-weight:bold; color:var(--primary);"><i class="fas fa-star" style="color:#f6c23e;"></i> Skor Kuis:</span>
-                                <span id="txt-skor-kuis" class="badge" style="background:#e74a3b; font-size:1.1rem; padding: 4px 10px;">0</span>
+                        <div class="progress-item" style="margin-top: 1.5rem; padding-top: 1.2rem; border-top: 1px dashed #e3e6f0;">
+                            <div class="progress-info" style="margin-bottom: 12px; align-items: center;">
+                                <span style="font-weight:700; color:var(--text-color);"><i class="fas fa-star" style="color:#f6c23e; font-size: 1.1rem; margin-right: 5px;"></i> Skor Kuis:</span>
+                                <span id="txt-skor-kuis" class="badge" style="background:#e74a3b; font-size:1.1rem; padding: 4px 12px; border-radius: 8px;">0</span>
                             </div>
-                            <div class="progress-info" style="margin-bottom: 12px;">
-                                <span style="font-weight:bold; color:var(--primary);"><i class="fas fa-gamepad" style="color:#8ab4f8;"></i> Skor Game 1:</span>
-                                <span id="txt-skor-game1" class="badge" style="background:#8ab4f8; font-size:1.1rem; padding: 4px 10px;">0</span>
+                            <div class="progress-info" style="margin-bottom: 12px; align-items: center;">
+                                <span style="font-weight:700; color:var(--text-color);"><i class="fas fa-gamepad" style="color:#8ab4f8; font-size: 1.1rem; margin-right: 5px;"></i> Skor Game 1:</span>
+                                <span id="txt-skor-game1" class="badge" style="background:#8ab4f8; font-size:1.1rem; padding: 4px 12px; border-radius: 8px;">0</span>
                             </div>
-                            <div class="progress-info">
-                                <span style="font-weight:bold; color:var(--primary);"><i class="fas fa-gamepad" style="color:#8ab4f8;"></i> Skor Game 2:</span>
-                                <span id="txt-skor-game2" class="badge" style="background:#8ab4f8; font-size:1.1rem; padding: 4px 10px;">0</span>
+                            <div class="progress-info" style="align-items: center;">
+                                <span style="font-weight:700; color:var(--text-color);"><i class="fas fa-gamepad" style="color:#8ab4f8; font-size: 1.1rem; margin-right: 5px;"></i> Skor Game 2:</span>
+                                <span id="txt-skor-game2" class="badge" style="background:#8ab4f8; font-size:1.1rem; padding: 4px 12px; border-radius: 8px;">0</span>
                             </div>
                         </div>
                     </div>
@@ -568,28 +635,57 @@
 
             <div id="page-petunjuk" class="page-view">
                 <div class="sub-section-card">
-                    <h3><i class="fas fa-directions"></i> Panduan Penggunaan Laboratorium Virtual</h3>
-                    <p style="margin-bottom: 10px;">Ikuti langkah-langkah berikut untuk memulai pembelajaran optimal:</p>
-                    <ol style="margin-left: 20px; line-height: 1.8;">
-                        <li>Buka Menu <strong>Capaian Pembelajaran</strong> untuk mengetahui gol target belajar Anda.</li>
-                        <li>Masuk ke <strong>Materi Pembelajaran</strong>, pelajari e-book materi zat padat/cair/gas serta tonton video edukasi yang disediakan. Jangan lupa centang kotak aktivitas jika selesai membaca/menonton.</li>
-                        <li>Lakukan uji coba mandiri secara langsung pada Menu <strong>Simulasi</strong> sesuai dengan jenis zat atau fenomena perubahan wujud yang ingin diamati.</li>
-                        <li>Evaluasi kemampuan Anda dengan menyelesaikan <strong>Kuis</strong> dan <strong>Game Edukasi</strong> mencocokkan objek wujud zat.</li>
-                    </ol>
+                    <h3><i class="fas fa-map-marked-alt" style="color:var(--primary)"></i> Peta Petualangan Belajarmu!</h3>
+                    <p style="margin-bottom: 15px; font-size: 1.05rem;">Halo <strong>Ilmuwan Cilik!</strong> 🧑‍🔬👩‍🔬 Yuk, ikuti langkah-langkah di bawah ini supaya petualangan belajarmu di Laboratorium Virtual makin seru dan menyenangkan:</p>
+                    
+                    <div style="display: flex; flex-direction: column; gap: 15px;">
+                        <div style="display: flex; gap: 15px; align-items: flex-start; background: #f8f9fc; padding: 15px; border-radius: 12px; border-left: 5px solid var(--warning);">
+                            <div style="background: var(--warning); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-weight: bold; font-size: 1.2rem; flex-shrink: 0;">1</div>
+                            <div>
+                                <h4 style="color: var(--text-color); margin-bottom: 5px;"><i class="fas fa-bullseye" style="color: var(--warning);"></i> Mulai dari "Capaian Pembelajaran"</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.6;">Lihat apa saja target yang akan kita capai hari ini. Di sana juga ada <strong>diagram rahasia</strong> tentang perubahan wujud zat, lho!</p>
+                            </div>
+                        </div>
 
-                    <div class="link-item-box" style="margin-top:15px; max-width: 350px; background:#eafff5; border-color:#1cc88a;">
+                        <div style="display: flex; gap: 15px; align-items: flex-start; background: #f8f9fc; padding: 15px; border-radius: 12px; border-left: 5px solid var(--success);">
+                            <div style="background: var(--success); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-weight: bold; font-size: 1.2rem; flex-shrink: 0;">2</div>
+                            <div>
+                                <h4 style="color: var(--text-color); margin-bottom: 5px;"><i class="fas fa-book-reader" style="color: var(--success);"></i> Buka "Materi Pembelajaran"</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.6;">Waktunya membaca buku pintar (E-Book) dan menonton video animasi! Kalau sudah selesai membaca atau menonton, <strong>jangan lupa klik centang kotak aktivitas</strong> agar progres belajarmu bertambah! ✅</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 15px; align-items: flex-start; background: #f8f9fc; padding: 15px; border-radius: 12px; border-left: 5px solid var(--primary);">
+                            <div style="background: var(--primary); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-weight: bold; font-size: 1.2rem; flex-shrink: 0;">3</div>
+                            <div>
+                                <h4 style="color: var(--text-color); margin-bottom: 5px;"><i class="fas fa-flask" style="color: var(--primary);"></i> Waktunya Beraksi di "Simulasi"</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.6;">Ini bagian paling seru! Kamu bisa melakukan uji coba perubahan wujud zat seperti di laboratorium sungguhan. Klik tombol <strong>"Mulai Uji"</strong> dan lihat apa yang terjadi jika suhu diubah-ubah! 🌡️</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 15px; align-items: flex-start; background: #f8f9fc; padding: 15px; border-radius: 12px; border-left: 5px solid var(--info);">
+                            <div style="background: var(--info); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-weight: bold; font-size: 1.2rem; flex-shrink: 0;">4</div>
+                            <div>
+                                <h4 style="color: var(--text-color); margin-bottom: 5px;"><i class="fas fa-gamepad" style="color: var(--info);"></i> Kumpulkan Skor di "Kuis & Game"</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.6;">Uji ingatanmu dan kumpulkan poin sebanyak-banyaknya! Selesaikan Kuis Utama dan mainkan Game Menjodohkan Kartu. Tunjukkan kalau kamu adalah juara sains sejati! 🏆</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="link-item-box" style="margin-top:20px; max-width: 400px; background:#eafff5; border-color:#1cc88a; padding: 15px;">
                         <div class="link-info">
                             <input type="checkbox" class="chk-progress" data-cat="bacaan" id="chk-petunjuk" disabled>
-                            <label for="chk-petunjuk">Telah Membaca Petunjuk Penggunaan</label>
+                            <label for="chk-petunjuk" style="font-size: 0.95rem;">Siap! Aku sudah paham cara mainnya 🚀</label>
                         </div>
                     </div>
                 </div>
-                <div class="sub-section-card" style="border-left: 5px solid #f6c23e;">
-                    <h3>💡 Tips Belajar Sukses</h3>
-                    <ul style="margin-left: 20px; line-height: 1.8; list-style-type: square;">
-                        <li>Gunakan Laptop/Tablet agar tampilan visual navigasi simulasi terasa lebih lapang dan detail objek terlihat jelas.</li>
-                        <li>Pastikan koneksi internet Anda stabil saat membuka tautan simulasi eksternal.</li>
-                        <li>Catatlah poin penting dari hasil perubahan suhu dan wujud benda saat melakukan simulasi praktikum.</li>
+
+                <div class="sub-section-card" style="border-top: 5px solid #f6c23e; background: linear-gradient(to right, #fff, #fffde7);">
+                    <h3 style="color: #d97706; border-bottom: none; margin-bottom: 5px;">💡 Tips Rahasia untuk Ilmuwan Cilik</h3>
+                    <ul style="margin-left: 20px; line-height: 1.8; list-style-type: none; padding-left: 0;">
+                        <li style="margin-bottom: 10px;"><i class="fas fa-laptop" style="color: #4e73df; width: 25px;"></i> <strong>Layar Lebih Besar:</strong> Gunakan Laptop atau Tablet supaya gambar dan alat-alat eksperimennya terlihat lebih jelas!</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-wifi" style="color: #1cc88a; width: 25px;"></i> <strong>Sinyal Super:</strong> Pastikan internetmu bagus ya, supaya video dan gamenya berjalan lancar.</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-pencil-alt" style="color: #f6c23e; width: 25px;"></i> <strong>Buku Catatan:</strong> Jadilah ilmuwan sungguhan dengan mencatat hal-hal baru yang kamu temukan saat mencoba simulasi!</li>
                     </ul>
                 </div>
             </div>
@@ -771,7 +867,7 @@
                                 <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb8" disabled>
                                 <label for="chk-eb8"><i class="fas fa-smog" style="color:#b23cfd"></i> Perubahan Menyublim</label>
                             </div>
-                            <button class="btn-open" onclick="openIframe('E-Book: Perubahan Menyublim', 'https://online.fliphtml5.com/fkhko/Perubahan-Wujud-Zat---Menyublim/', 'chk-eb8')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            <button class="btn-open" onclick="openIframe('E-Book: Perubahan Menyublim', 'https://online.fliphtml5.com/fkhko/Perubahan-Wujud-Zat---Menublim/', 'chk-eb8')"><i class="fas fa-external-link-alt"></i> Baca</button>
                         </div>
                         <div class="link-item-box">
                             <div class="link-info">
@@ -841,7 +937,7 @@
                                 <input type="checkbox" class="chk-progress" data-cat="simulasi" id="chk-sim6" disabled>
                                 <label for="chk-sim6"><i class="fas fa-cloud" style="color:#f6c23e"></i> Simulasi: Menguap</label>
                             </div>
-                            <button class="btn-open" onclick="openIframe('Simulasi Menguap', 'https://fauziah04nianingsih-arch.github.io/vlab-menguap-1/', 'chk-sim6')"><i class="fas fa-microscope"></i> Mulai Uji</button>
+                            <button class="btn-open" onclick="openIframe('Simulasi Menguap', 'https://fauziahsurya.github.io/Vlab-menguap-1/', 'chk-sim6')"><i class="fas fa-microscope"></i> Mulai Uji</button>
                         </div>
                         <div class="link-item-box">
                             <div class="link-info">
@@ -855,7 +951,7 @@
                                 <input type="checkbox" class="chk-progress" data-cat="simulasi" id="chk-sim8" disabled>
                                 <label for="chk-sim8"><i class="fas fa-wind" style="color:#8ab4f8"></i> Simulasi: Menyublim</label>
                             </div>
-                            <button class="btn-open" onclick="openIframe('Simulasi Menyublim', 'https://fauziah04nianingsih-arch.github.io/vlab-menyublim/', 'chk-sim8')"><i class="fas fa-microscope"></i> Mulai Uji</button>
+                            <button class="btn-open" onclick="openIframe('Simulasi Menyublim', 'https://fauziahsurya.github.io/Vlab-menyublim/', 'chk-sim8')"><i class="fas fa-microscope"></i> Mulai Uji</button>
                         </div>
                         <div class="link-item-box">
                             <div class="link-info">
