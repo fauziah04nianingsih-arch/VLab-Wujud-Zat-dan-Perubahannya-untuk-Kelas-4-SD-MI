@@ -182,7 +182,7 @@
         .menu-toggle-btn { background: none; border: none; font-size: 1.4rem; color: var(--primary); cursor: pointer; padding: 5px; }
 
         .sidebar {
-            width: 320px; /* Diperlebar agar semua menu terlihat jelas */
+            width: 320px;
             background-color: var(--white);
             border-right: 1px solid #e3e6f0;
             display: flex;
@@ -209,7 +209,6 @@
         .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 0.65rem; font-weight: bold; background: var(--success); color: white; margin-top: 3px; }
         .teacher-badge { background-color: #f6c23e !important; color: #333 !important; }
 
-        /* MODIFIKASI: Visualisasi Menu Lebih Menarik */
         .nav-menu { list-style: none; display: flex; flex-direction: column; gap: 8px; }
         .nav-item { 
             display: flex; 
@@ -218,7 +217,7 @@
             padding: 0.8rem 1.2rem; 
             color: var(--text-muted); 
             text-decoration: none; 
-            border-radius: 50px; /* Pill shape */
+            border-radius: 50px;
             cursor: pointer; 
             font-weight: 500; 
             font-size: 0.9rem; 
@@ -242,7 +241,6 @@
         .logout-btn { margin-top: auto; color: #e74a3b; border: 1px solid transparent; }
         .logout-btn:hover { background-color: #fff1f0; color: #e74a3b !important; border: 1px solid #ffccc7; }
 
-        /* MODIFIKASI: Welcome Banner Lebih Indah */
         .welcome-banner { 
             background: linear-gradient(120deg, #ffffff 0%, #f0f4ff 100%); 
             padding: 2rem; 
@@ -270,7 +268,6 @@
         .dashboard-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; }
         .section-title { font-size: 1.2rem; font-weight: 600; margin-bottom: 1.2rem; grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; }
         
-        /* MODIFIKASI: Kartu Fitur (Feature Card) Lebih Hidup */
         .features-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
         .feature-card { 
             background: var(--white); 
@@ -357,7 +354,7 @@
         .grid-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.2rem; margin-top: 1rem; }
         .link-item-box { background: #fdfdfd; border: 1px solid #e3e6f0; padding: 1.2rem; border-radius: 12px; display: flex; align-items: center; justify-content: space-between; gap: 10px; transition: all 0.3s ease; box-shadow: 0 2px 5px rgba(0,0,0,0.02); }
         .link-item-box:hover { border-color: var(--primary); background: #f8faff; transform: translateY(-3px); box-shadow: 0 5px 15px rgba(78,115,223,0.1); }
-        .link-info { display: flex; align-items: center; gap: 12px; }
+        .link-info { display: flex; align-items: center; gap: 12px; flex-grow: 1; }
         .link-info label { font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: color 0.3s; color: #4a4b55; }
         
         .btn-open { padding: 0.5rem 1rem; background-color: var(--primary); color: white; border: none; border-radius: 8px; font-size: 0.85rem; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; transition: all 0.3s; }
@@ -813,68 +810,95 @@
                 <div class="sub-section-card">
                     <h3><i class="fas fa-atlas"></i> Interactive E-Books</h3>
                     <div class="grid-links">
-                        <div class="link-item-box">
-                            <div class="link-info">
-                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb1" disabled>
-                                <label for="chk-eb1"><i class="fas fa-cube" style="color:var(--padat-color)"></i> Zat Padat & Ciri</label>
+                        <div class="link-item-box" style="flex-direction: column; align-items: stretch; gap: 15px;">
+                            <div class="link-info" style="align-items: flex-start;">
+                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb1" disabled style="margin-top: 2px;">
+                                <label for="chk-eb1" style="line-height: 1.4;"><i class="fas fa-cube" style="color:var(--padat-color)"></i> Zat Padat & Ciri</label>
                             </div>
-                            <button class="btn-open" onclick="openIframe('E-Book: Zat Padat', 'https://online.fliphtml5.com/eliry/Wujud-Zat-Padat-dan-Ciri-cirinya/', 'chk-eb1')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                                <a href="https://online.fliphtml5.com/eliry/Wujud-Zat-Padat-dan-Ciri-cirinya/" target="_blank" class="btn-open" style="background-color: #1cc88a; justify-content: center; text-decoration: none;" title="Unduh Materi"><i class="fas fa-download"></i> Unduh</a>
+                                <button class="btn-open" style="justify-content: center;" onclick="openIframe('E-Book: Zat Padat', 'https://online.fliphtml5.com/eliry/Wujud-Zat-Padat-dan-Ciri-cirinya/', 'chk-eb1')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            </div>
                         </div>
-                        <div class="link-item-box">
-                            <div class="link-info">
-                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb2" disabled>
-                                <label for="chk-eb2"><i class="fas fa-tint" style="color:var(--cair-color)"></i> Zat Cair & Ciri</label>
+                        <div class="link-item-box" style="flex-direction: column; align-items: stretch; gap: 15px;">
+                            <div class="link-info" style="align-items: flex-start;">
+                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb2" disabled style="margin-top: 2px;">
+                                <label for="chk-eb2" style="line-height: 1.4;"><i class="fas fa-tint" style="color:var(--cair-color)"></i> Zat Cair & Ciri</label>
                             </div>
-                            <button class="btn-open" onclick="openIframe('E-Book: Zat Cair', 'https://online.fliphtml5.com/eliry/Wujud-Zat-Cair-dan-Ciri-cirinya/', 'chk-eb2')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                                <a href="https://online.fliphtml5.com/eliry/Wujud-Zat-Cair-dan-Ciri-cirinya/" target="_blank" class="btn-open" style="background-color: #1cc88a; justify-content: center; text-decoration: none;" title="Unduh Materi"><i class="fas fa-download"></i> Unduh</a>
+                                <button class="btn-open" style="justify-content: center;" onclick="openIframe('E-Book: Zat Cair', 'https://online.fliphtml5.com/eliry/Wujud-Zat-Cair-dan-Ciri-cirinya/', 'chk-eb2')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            </div>
                         </div>
-                        <div class="link-item-box">
-                            <div class="link-info">
-                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb3" disabled>
-                                <label for="chk-eb3"><i class="fas fa-wind" style="color:var(--gas-color)"></i> Zat Gas & Ciri</label>
+                        <div class="link-item-box" style="flex-direction: column; align-items: stretch; gap: 15px;">
+                            <div class="link-info" style="align-items: flex-start;">
+                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb3" disabled style="margin-top: 2px;">
+                                <label for="chk-eb3" style="line-height: 1.4;"><i class="fas fa-wind" style="color:var(--gas-color)"></i> Zat Gas & Ciri</label>
                             </div>
-                            <button class="btn-open" onclick="openIframe('E-Book: Zat Gas', 'https://online.fliphtml5.com/eliry/Wujud-Zat-Gas-dan-Ciri-cirinya/', 'chk-eb3')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                                <a href="https://online.fliphtml5.com/eliry/Wujud-Zat-Gas-dan-Ciri-cirinya/" target="_blank" class="btn-open" style="background-color: #1cc88a; justify-content: center; text-decoration: none;" title="Unduh Materi"><i class="fas fa-download"></i> Unduh</a>
+                                <button class="btn-open" style="justify-content: center;" onclick="openIframe('E-Book: Zat Gas', 'https://online.fliphtml5.com/eliry/Wujud-Zat-Gas-dan-Ciri-cirinya/', 'chk-eb3')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            </div>
                         </div>
-                        <div class="link-item-box">
-                            <div class="link-info">
-                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb4" disabled>
-                                <label for="chk-eb4"><i class="fas fa-ice-cream" style="color:#e74a3b"></i> Perubahan Mencair</label>
+                        <div class="link-item-box" style="flex-direction: column; align-items: stretch; gap: 15px;">
+                            <div class="link-info" style="align-items: flex-start;">
+                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb4" disabled style="margin-top: 2px;">
+                                <label for="chk-eb4" style="line-height: 1.4;"><i class="fas fa-ice-cream" style="color:#e74a3b"></i> Perubahan Mencair</label>
                             </div>
-                            <button class="btn-open" onclick="openIframe('E-Book: Perubahan Mencair', 'https://online.fliphtml5.com/eliry/Perubahan-Wujud-Zat---Mencair/', 'chk-eb4')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                                <a href="https://online.fliphtml5.com/eliry/Perubahan-Wujud-Zat---Mencair/" target="_blank" class="btn-open" style="background-color: #1cc88a; justify-content: center; text-decoration: none;" title="Unduh Materi"><i class="fas fa-download"></i> Unduh</a>
+                                <button class="btn-open" style="justify-content: center;" onclick="openIframe('E-Book: Perubahan Mencair', 'https://online.fliphtml5.com/eliry/Perubahan-Wujud-Zat---Mencair/', 'chk-eb4')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            </div>
                         </div>
-                        <div class="link-item-box">
-                            <div class="link-info">
-                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb5" disabled>
-                                <label for="chk-eb5"><i class="fas fa-snowflake" style="color:#4e73df"></i> Perubahan Membeku</label>
+                        <div class="link-item-box" style="flex-direction: column; align-items: stretch; gap: 15px;">
+                            <div class="link-info" style="align-items: flex-start;">
+                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb5" disabled style="margin-top: 2px;">
+                                <label for="chk-eb5" style="line-height: 1.4;"><i class="fas fa-snowflake" style="color:#4e73df"></i> Perubahan Membeku</label>
                             </div>
-                            <button class="btn-open" onclick="openIframe('E-Book: Perubahan Membeku', 'https://online.fliphtml5.com/fkhko/Perubahan-Wujud-Zat---Membeku/', 'chk-eb5')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                                <a href="https://online.fliphtml5.com/fkhko/Perubahan-Wujud-Zat---Membeku/" target="_blank" class="btn-open" style="background-color: #1cc88a; justify-content: center; text-decoration: none;" title="Unduh Materi"><i class="fas fa-download"></i> Unduh</a>
+                                <button class="btn-open" style="justify-content: center;" onclick="openIframe('E-Book: Perubahan Membeku', 'https://online.fliphtml5.com/fkhko/Perubahan-Wujud-Zat---Membeku/', 'chk-eb5')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            </div>
                         </div>
-                        <div class="link-item-box">
-                            <div class="link-info">
-                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb6" disabled>
-                                <label for="chk-eb6"><i class="fas fa-fire-alt" style="color:#f6c23e"></i> Perubahan Menguap</label>
+                        <div class="link-item-box" style="flex-direction: column; align-items: stretch; gap: 15px;">
+                            <div class="link-info" style="align-items: flex-start;">
+                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb6" disabled style="margin-top: 2px;">
+                                <label for="chk-eb6" style="line-height: 1.4;"><i class="fas fa-fire-alt" style="color:#f6c23e"></i> Perubahan Menguap</label>
                             </div>
-                            <button class="btn-open" onclick="openIframe('E-Book: Perubahan Menguap', 'https://online.fliphtml5.com/fkhko/Perubahan-Wujud-Zat---Menguap/', 'chk-eb6')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                                <a href="https://online.fliphtml5.com/fkhko/Perubahan-Wujud-Zat---Menguap/" target="_blank" class="btn-open" style="background-color: #1cc88a; justify-content: center; text-decoration: none;" title="Unduh Materi"><i class="fas fa-download"></i> Unduh</a>
+                                <button class="btn-open" style="justify-content: center;" onclick="openIframe('E-Book: Perubahan Menguap', 'https://online.fliphtml5.com/fkhko/Perubahan-Wujud-Zat---Menguap/', 'chk-eb6')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            </div>
                         </div>
-                        <div class="link-item-box">
-                            <div class="link-info">
-                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb7" disabled>
-                                <label for="chk-eb7"><i class="fas fa-cloud-rain" style="color:#a6b5cc"></i> Perubahan Mengembun</label>
+                        <div class="link-item-box" style="flex-direction: column; align-items: stretch; gap: 15px;">
+                            <div class="link-info" style="align-items: flex-start;">
+                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb7" disabled style="margin-top: 2px;">
+                                <label for="chk-eb7" style="line-height: 1.4;"><i class="fas fa-cloud-rain" style="color:#a6b5cc"></i> Perubahan Mengembun</label>
                             </div>
-                            <button class="btn-open" onclick="openIframe('E-Book: Perubahan Mengembun', 'https://online.fliphtml5.com/jbtlt/qfsu/', 'chk-eb7')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                                <a href="https://online.fliphtml5.com/jbtlt/qfsu/" target="_blank" class="btn-open" style="background-color: #1cc88a; justify-content: center; text-decoration: none;" title="Unduh Materi"><i class="fas fa-download"></i> Unduh</a>
+                                <button class="btn-open" style="justify-content: center;" onclick="openIframe('E-Book: Perubahan Mengembun', 'https://online.fliphtml5.com/jbtlt/qfsu/', 'chk-eb7')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            </div>
                         </div>
-                        <div class="link-item-box">
-                            <div class="link-info">
-                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb8" disabled>
-                                <label for="chk-eb8"><i class="fas fa-smog" style="color:#b23cfd"></i> Perubahan Menyublim</label>
+                        <div class="link-item-box" style="flex-direction: column; align-items: stretch; gap: 15px;">
+                            <div class="link-info" style="align-items: flex-start;">
+                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb8" disabled style="margin-top: 2px;">
+                                <label for="chk-eb8" style="line-height: 1.4;"><i class="fas fa-smog" style="color:#b23cfd"></i> Perubahan Menyublim</label>
                             </div>
-                            <button class="btn-open" onclick="openIframe('E-Book: Perubahan Menyublim', 'https://online.fliphtml5.com/fkhko/Perubahan-Wujud-Zat---Menublim/', 'chk-eb8')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                                <a href="https://online.fliphtml5.com/fkhko/Perubahan-Wujud-Zat---Menublim/" target="_blank" class="btn-open" style="background-color: #1cc88a; justify-content: center; text-decoration: none;" title="Unduh Materi"><i class="fas fa-download"></i> Unduh</a>
+                                <button class="btn-open" style="justify-content: center;" onclick="openIframe('E-Book: Perubahan Menyublim', 'https://online.fliphtml5.com/fkhko/Perubahan-Wujud-Zat---Menublim/', 'chk-eb8')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            </div>
                         </div>
-                        <div class="link-item-box">
-                            <div class="link-info">
-                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb9" disabled>
-                                <label for="chk-eb9"><i class="fas fa-shapes" style="color:#fd7e14"></i> Perubahan Mengkristal</label>
+                        <div class="link-item-box" style="flex-direction: column; align-items: stretch; gap: 15px;">
+                            <div class="link-info" style="align-items: flex-start;">
+                                <input type="checkbox" class="chk-progress" data-cat="ebook" id="chk-eb9" disabled style="margin-top: 2px;">
+                                <label for="chk-eb9" style="line-height: 1.4;"><i class="fas fa-shapes" style="color:#fd7e14"></i> Perubahan Mengkristal</label>
                             </div>
-                            <button class="btn-open" onclick="openIframe('E-Book: Perubahan Mengkristal', 'https://online.fliphtml5.com/jbtlt/Perubahan-Wujud-Zat---Mengkristal-1/', 'chk-eb9')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                                <a href="https://online.fliphtml5.com/jbtlt/Perubahan-Wujud-Zat---Mengkristal-1/" target="_blank" class="btn-open" style="background-color: #1cc88a; justify-content: center; text-decoration: none;" title="Unduh Materi"><i class="fas fa-download"></i> Unduh</a>
+                                <button class="btn-open" style="justify-content: center;" onclick="openIframe('E-Book: Perubahan Mengkristal', 'https://online.fliphtml5.com/jbtlt/Perubahan-Wujud-Zat---Mengkristal-1/', 'chk-eb9')"><i class="fas fa-external-link-alt"></i> Baca</button>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -882,12 +906,12 @@
                 <div class="sub-section-card">
                     <h3><i class="fab fa-youtube" style="color:#e74a3b"></i> Media Video Pembelajaran</h3>
                     <div class="grid-links">
-                        <div class="link-item-box" style="grid-template-columns: 1fr auto;">
-                            <div class="link-info">
-                                <input type="checkbox" class="chk-progress" data-cat="video" id="chk-v1" disabled>
-                                <label for="chk-v1"><strong>Tonton Video:</strong> Wujud Zat dan Perubahannya (IPAS Kelas 4)</label>
+                        <div class="link-item-box" style="flex-direction: column; align-items: stretch; gap: 15px; background: #fff5f5; border-color: #ffcccc;">
+                            <div class="link-info" style="align-items: flex-start;">
+                                <input type="checkbox" class="chk-progress" data-cat="video" id="chk-v1" disabled style="margin-top: 2px;">
+                                <label for="chk-v1" style="line-height: 1.4;"><strong>Tonton Video:</strong> Wujud Zat dan Perubahannya (IPAS Kelas 4)</label>
                             </div>
-                            <a href="https://youtu.be/8r4KFU1g-Vs?si=a5c8M7QktmFFYhCe" target="_blank" class="btn-open" style="background:#e74a3b;" onclick="setTimeout(()=>autoCheck('chk-v1'), 3000)"><i class="fab fa-youtube"></i> Putar di YouTube</a>
+                            <a href="https://youtu.be/8r4KFU1g-Vs?si=a5c8M7QktmFFYhCe" target="_blank" class="btn-open" style="background:#e74a3b; justify-content: center; width: 100%; font-size: 1rem; padding: 0.8rem; text-decoration: none;" onclick="setTimeout(()=>autoCheck('chk-v1'), 3000)"><i class="fab fa-youtube" style="font-size: 1.2rem;"></i> Putar di YouTube</a>
                         </div>
                     </div>
                 </div>
@@ -1794,10 +1818,19 @@ initGame();
                 sidebar.classList.remove('active');
                 overlay.classList.remove('active');
 
+                // Mengembalikan UI Dashboard agar tidak menunjukkan data pengguna sebelumnya
+                document.querySelectorAll('.progress-bar-fill').forEach(el => el.style.width = '0%');
+                document.querySelectorAll('[id^="txt-p-"]').forEach(el => el.innerText = '0%');
+                if(document.getElementById('txt-skor-kuis')) document.getElementById('txt-skor-kuis').innerText = '0';
+                if(document.getElementById('txt-skor-game1')) document.getElementById('txt-skor-game1').innerText = '0';
+                if(document.getElementById('txt-skor-game2')) document.getElementById('txt-skor-game2').innerText = '0';
+                document.querySelectorAll('.chk-progress').forEach(chk => chk.checked = false);
+
                 document.getElementById('loginPage').style.display = 'flex';
                 setTimeout(() => {
                     document.getElementById('loginPage').style.opacity = '1';
                 }, 50);
+                
                 setWelcomeBanner('murid');
                 switchPage('dashboard', document.querySelectorAll('.nav-menu .nav-item')[0]);
             }
